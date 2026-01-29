@@ -1,0 +1,15 @@
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+.env
+*.log
+.DS_Store
+coverage/
+.nyc_output/
+config/token.json
+config/token.config.js
+/reports/*.json
+/reports/*.html
+!reports/.gitkeep
+
